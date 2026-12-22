@@ -14,7 +14,7 @@ jobs:
       - run: flutter create --platforms android --project-name lexicon333 .
       - run: |
           m=android/app/src/main/AndroidManifest.xml
-          sed -i 's/android:label="[^"]*"/android:label="Lexicon 333"/' $m
+          sed -i 's/android:label="[^"]*"/android:label="333 Flashcard"/' $m
           sed -i 's|<application|<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>\n    <application|' $m
           for d in android/app/src/main/res/mipmap-*dpi; do cp assets/icon.png $d/ic_launcher.png; done
       - run: flutter pub get
